@@ -7,6 +7,7 @@
 ## Project Description
 
 Smart Grader is a website with tools to generate and grade homeworks, with different views users based on how they interact with the homework. The website will not only allow the scoring of mathematically based questions, as is current industry standard, but with NLP will also allow the generation and scoring of text-based questions/answers.​Depending on the scope and success of the deliverables, more and more macro tools will be layered on top of the product. This will allow for more user personas, such as educational organizations and/or parents.​The product may also include a paywall for various features.​
+
 Smart Grader could be easily accessed on your local browser at:-[http://ec2-54-145-120-193.compute-1.amazonaws.com](http://ec2-54-145-120-193.compute-1.amazonaws.com)
 
 ## Team Members
