@@ -53,6 +53,7 @@ The frontend of Smart Grader is implemented using HTML, CSS, and Javascript.Ther
 <img src="https://seeklogo.com/images/P/python-logo-C50EED1930-seeklogo.com.png" width="370" height="370">
 <img src="https://www.brcline.com/wp-content/uploads/2016/01/bootstrap-logo.png" width="370" height="370">
 
+
 ## CS691, Fall 2021 Deliverables
 
 ### Presentations (Sprint Reviews)
@@ -63,6 +64,7 @@ The frontend of Smart Grader is implemented using HTML, CSS, and Javascript.Ther
 ## Team Data repository
 * [One Drive](https://paceuniversity-my.sharepoint.com/personal/eh26833n_pace_edu/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Feh26833n%5Fpace%5Fedu%2FDocuments%2FCS691)
 * [GitHub](https://github.com/joseph-dougal/CS691/)
+
 
 ## Team Communication
 * Zoom
