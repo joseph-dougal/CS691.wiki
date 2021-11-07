@@ -42,10 +42,6 @@ Smart Grader could be easily accessed on your local browser at:-[http://ec2-54-1
 The frontend of Smart Grader is implemented using HTML, CSS, and Javascript.There are basically three different user types-Teacher/Educator,Student,Others.Each of the user types would be able to create account in Smart Grader.Any existing users would also be able to reset their password using 'Forgot Password' option present in the login page.After logging into the website, each type of user would be able to perform task specific to the user.A teacher would be able to create questionaries for the student assignment and post the answers in Smart Grader which will allow the Smart Grader to grade the students based on the answers provided by the teacher.The teacher could also upload textbooks and notes in form of pdf or text files for the students to refer for the assignment.A teacher would get notified once a student has posted the answers for any assignment with the grades graded by Smart Grader.A student will get notification when any assignment is posted in Smart Grader after which they would be able to either write the answers to the questions or use the 'take me to the text' button available with Smart Grader which would direct the student to the part of textbook/notes where they could most probably find the answers to the assignment questions.Any parent or head of department(of an organization) could log in to Smart Grader and search the student/children names to find the list of assignments attempted by the student/child and their academic progress.
 
 ## Technologies Used
-* TensorFlow
-* AWS (Amazon Web Services)​
-* Python​
-* Bootstrap​ 
 
 <img src="https://www.tensorflow.org/images/tf_logo_social.png" width="370" height="370">
 <img src="https://www.computing.co.uk/api/v1/wps/2136edb/8efaf5e2-4687-46e9-a8df-3e1a7493e150/3/AWS-580x358.jpg" width="370" height="370">
