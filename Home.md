@@ -11,12 +11,16 @@ Smart Grader is a website with tools to generate and grade homeworks, with diffe
 Smart Grader could be easily accessed on your local browser at:-[http://ec2-54-145-120-193.compute-1.amazonaws.com](http://ec2-54-145-120-193.compute-1.amazonaws.com)
 
 ## Team Members
-* AKANKSHYA BISWAL​
-* EMI HARRY​
-* GIO ABOU JAOUDE​
-* JONATHAN ANGAMARCA​
-* JOSEPH DOUGAL​
-* JOSE SALCEDO​
+
+[![](https://github.com/joseph-dougal/CS691/blob/main/Team/AKANKSHYA_cropped.jpg)](https://www.linkedin.com/in/akankshya-biswal-74b3aa79/)
+[![](https://github.com/joseph-dougal/CS691/blob/main/Team/Emi_cropped.jpg)](https://www.linkedin.com/in/EmiHarry)
+
+[![](https://github.com/joseph-dougal/CS691/blob/main/Team/Gio_cropped.jpg)](Gio)
+[![](https://github.com/joseph-dougal/CS691/blob/main/Team/Jonathan_cropped.jpg)](Johnathan)
+
+[![](https://github.com/joseph-dougal/CS691/blob/main/Team/Joseph_cropped.jpg)](Joseph)
+[![](https://github.com/joseph-dougal/CS691/blob/main/Team/Jose_cropped.jpg)](Jose)
+
 * RITHVIK SUBRAMANYA​
 * TJ RABBANI​
 
@@ -45,6 +49,7 @@ The frontend of Smart Grader is implemented using HTML, CSS, and Javascript.Ther
 
 <img src="https://www.tensorflow.org/images/tf_logo_social.png" width="370" height="370">
 <img src="https://www.computing.co.uk/api/v1/wps/2136edb/8efaf5e2-4687-46e9-a8df-3e1a7493e150/3/AWS-580x358.jpg" width="370" height="370">
+
 <img src="https://seeklogo.com/images/P/python-logo-C50EED1930-seeklogo.com.png" width="370" height="370">
 <img src="https://www.brcline.com/wp-content/uploads/2016/01/bootstrap-logo.png" width="370" height="370">
 
