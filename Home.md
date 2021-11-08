@@ -1,8 +1,6 @@
 # Smart GRADER - Pace University Capstone Project
 
-<p align="center">
-<img src="https://i.ibb.co/hB0CBW2/Screen-Shot-2021-10-18-at-10-55-26-PM.png" width="750" height="400">
-</p>
+![](https://github.com/joseph-dougal/CS691/blob/main/wiki_images/system_imgs/ScreenShot6.png)
 
 ## Project Description
 
@@ -12,32 +10,34 @@ Smart Grader could be easily accessed on your local browser at:-[http://ec2-54-1
 
 ## Team Members
 
-[![](https://github.com/joseph-dougal/CS691/blob/main/Team/AKANKSHYA_cropped.jpg)](https://www.linkedin.com/in/akankshya-biswal-74b3aa79/)
-[![](https://github.com/joseph-dougal/CS691/blob/main/Team/Emi_cropped.jpg)](https://www.linkedin.com/in/EmiHarry)
+[![](https://github.com/joseph-dougal/CS691/blob/main/wiki_images/Team/AKANKSHYA_cropped.jpg)](https://www.linkedin.com/in/akankshya-biswal-74b3aa79/)
+[![](https://github.com/joseph-dougal/CS691/blob/main/wiki_images/Team/Emi_cropped.jpg)](https://www.linkedin.com/in/EmiHarry)
 
-[![](https://github.com/joseph-dougal/CS691/blob/main/Team/Gio_cropped.jpg)](Gio)
-[![](https://github.com/joseph-dougal/CS691/blob/main/Team/Jonathan_cropped.jpg)](Johnathan)
+[![](https://github.com/joseph-dougal/CS691/blob/main/wiki_images/Team/Gio_cropped.jpg)](Gio)
+[![](https://github.com/joseph-dougal/CS691/blob/main/wiki_images/Team/Jonathan_cropped.jpg)](Johnathan)
 
-[![](https://github.com/joseph-dougal/CS691/blob/main/Team/Joseph_cropped.jpg)](Joseph)
-[![](https://github.com/joseph-dougal/CS691/blob/main/Team/Jose_cropped.jpg)](Jose)
+[![](https://github.com/joseph-dougal/CS691/blob/main/wiki_images/Team/Joseph_cropped.jpg)](Joseph)
+[![](https://github.com/joseph-dougal/CS691/blob/main/wiki_images/Team/Jose_cropped.jpg)](Jose)
 
-[![](https://github.com/joseph-dougal/CS691/blob/main/Team/TJ_cropped.jpg)](Tj)
+[![](https://github.com/joseph-dougal/CS691/blob/main/wiki_images/Team/TJ_cropped.jpg)](Tj)
 
 * RITHVIK SUBRAMANYA​
 
 
 ## Guided By
 * PROF. HENERY WONG
-<img src="https://www.coursehero.com/ch-assets/profile_pics/Henry-Wong-ec06693651e7114ec79cfb5fd99c0f616de113b4.jpg" width="250" height="250">
 
 
 ## Project Design
-<img src="https://i.ibb.co/HzfpG6W/Screen-Shot-2021-10-27-at-9-47-57-AM.png" width="300" height="300">
-<img src="https://i.ibb.co/RBZcHVw/Screen-Shot-2021-10-27-at-9-47-12-AM.png" width="300" height="300">
-<img src="https://i.ibb.co/5TX9X69/Screen-Shot-2021-10-27-at-9-54-31-AM.png" width="300" height="300">
-<img src="https://i.ibb.co/BL7Hs4h/Screen-Shot-2021-10-27-at-9-53-24-AM.png" width="300" height="300">
-<img src="https://i.ibb.co/zGkFF8z/Screen-Shot-2021-10-27-at-9-56-45-AM.png" width="300" height="300">
-<img src="https://i.ibb.co/XLfTdyt/Screen-Shot-2021-10-27-at-9-57-40-AM.png" width="300" height="300">
+
+![](https://github.com/joseph-dougal/CS691/blob/main/wiki_images/system_imgs/ScreenShot7.png)
+![](https://github.com/joseph-dougal/CS691/blob/main/wiki_images/system_imgs/ScreenShot1.png)
+
+![](https://github.com/joseph-dougal/CS691/blob/main/wiki_images/system_imgs/ScreenShot2.png)
+![](https://github.com/joseph-dougal/CS691/blob/main/wiki_images/system_imgs/ScreenShot3.png)
+
+![](https://github.com/joseph-dougal/CS691/blob/main/wiki_images/system_imgs/ScreenShot4.png)
+![](https://github.com/joseph-dougal/CS691/blob/main/wiki_images/system_imgs/ScreenShot5.png)
 
 
 
