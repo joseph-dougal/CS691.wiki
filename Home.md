@@ -19,9 +19,9 @@ Smart Grader could be easily accessed on your local browser at:-[http://ec2-54-1
 ![](https://github.com/joseph-dougal/CS691/blob/main/wiki_images/Team/Joseph_cropped.jpg)
 ![](https://github.com/joseph-dougal/CS691/blob/main/wiki_images/Team/Jose_cropped.jpg)
 
+![](https://github.com/joseph-dougal/CS691/blob/main/wiki_images/Team/Rithvik.jpg)
 ![](https://github.com/joseph-dougal/CS691/blob/main/wiki_images/Team/TJ_cropped.jpg)
 
-* RITHVIK SUBRAMANYA​
 
 
 ## Guided By
