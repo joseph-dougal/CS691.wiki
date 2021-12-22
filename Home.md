@@ -61,7 +61,8 @@ The frontend of Smart Grader is implemented using HTML, CSS, and Javascript.Ther
 2. [Project Deliverable 1 - Powerpoint Slides](https://github.com/joseph-dougal/CS691/blob/main/Powerpoint/Deliverable_One.pptx)
 
 ### PROJECT DELIVERABLE 2:-
-1. [Project Deliverable 2 - Powerpoint Slides](https://github.com/joseph-dougal/CS691/blob/main/Powerpoint/Deliverable_Two.pptx)
+1. [Project Deliverable 2 - Team Presentation](https://nam12.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DTDYD9ReSvbs&data=04%7C01%7C%7Ce14b8c6d45dc4a21097608d9c58e341c%7C0799c53eca9a49e88901064a6412a41d%7C0%7C0%7C637758036816527170%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000&sdata=MaNNAeXFBRG5cLS6H4WHfILLc1qScDMyTG41BpuhfoA%3D&reserved=0)
+2. [Project Deliverable 2 - Powerpoint Slides](https://github.com/joseph-dougal/CS691/blob/main/Powerpoint/Deliverable_Two.pptx)
 
 ### PROJECT DELIVERABLE 3:-
 1. [Project Deliverable 3 - Tech Paper ](https://github.com/joseph-dougal/CS691/blob/main/Powerpoint/CS691_tech_paper.pdf)
