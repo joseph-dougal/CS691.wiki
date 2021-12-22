@@ -58,16 +58,16 @@ The frontend of Smart Grader is implemented using HTML, CSS, and Javascript.Ther
 
 ### PROJECT DELIVERABLE 1:-
 1. [Project Deliverable 1 - Team Presentation](https://classes.pace.edu/d2l/le/content/325891/viewContent/1534498/View)
-2. [Project Deliverable 1- Powerpoint Slides](https://github.com/joseph-dougal/CS691/blob/main/Powerpoint/Deliverable_One.pptx)
+2. [Project Deliverable 1 - Powerpoint Slides](https://github.com/joseph-dougal/CS691/blob/main/Powerpoint/Deliverable_One.pptx)
 
 ### PROJECT DELIVERABLE 2:-
-1. [Project Deliverable 2- Powerpoint Slides](https://github.com/joseph-dougal/CS691/blob/main/Powerpoint/Deliverable_Two.pptx)
+1. [Project Deliverable 2 - Powerpoint Slides](https://github.com/joseph-dougal/CS691/blob/main/Powerpoint/Deliverable_Two.pptx)
 
 ### PROJECT DELIVERABLE 3:-
-1. [Project Deliverable 3- Tech Paper ](https://github.com/joseph-dougal/CS691/blob/main/Powerpoint/CS691_tech_paper.pdf)
+1. [Project Deliverable 3 - Tech Paper ](https://github.com/joseph-dougal/CS691/blob/main/Powerpoint/CS691_tech_paper.pdf)
 
 ### PROJECT DELIVERABLE 4:-
-1. [Project Deliverable 4- Powerpoint Slides](https://github.com/joseph-dougal/CS691/blob/main/Powerpoint/Deliverable_Four.pptx)
+1. [Project Deliverable 4 - Powerpoint Slides](https://github.com/joseph-dougal/CS691/blob/main/Powerpoint/Deliverable_Four.pptx)
 
 ### MILESTONE TIMELINES:
 [Timeline for SmartGrader,Fall 2021 Deliverables](https://github.com/joseph-dougal/CS691/blob/main/Powerpoint/Milestone_Timeline.pdf)
