@@ -1,14 +1,14 @@
-# Smart GRADER - Pace University Capstone Project
+# SMART GRADER - Pace University Capstone Project
 
 ![](https://github.com/joseph-dougal/CS691/blob/main/wiki_images/system_imgs/ScreenShot6.png)
 
-## Project Description
+## PROJECT DESCRIPTION:
 
 Smart Grader is a website with tools to generate and grade homeworks, with different views users based on how they interact with the homework. The website will not only allow the scoring of mathematically based questions, as is current industry standard, but with NLP will also allow the generation and scoring of text-based questions/answers.​Depending on the scope and success of the deliverables, more and more macro tools will be layered on top of the product. This will allow for more user personas, such as educational organizations and/or parents.​The product may also include a paywall for various features.​
 
 Smart Grader could be easily accessed on your local browser at:-[http://ec2-54-145-120-193.compute-1.amazonaws.com](http://ec2-54-145-120-193.compute-1.amazonaws.com)
 
-## Team Members
+## TEAM MEMBERS:
 
 [![](https://github.com/joseph-dougal/CS691/blob/main/wiki_images/Team/AKANKSHYA_cropped.jpg)](https://www.linkedin.com/in/akankshya-biswal-74b3aa79/)
 [![](https://github.com/joseph-dougal/CS691/blob/main/wiki_images/Team/Emi_cropped.jpg)](https://www.linkedin.com/in/EmiHarry)
@@ -24,11 +24,11 @@ Smart Grader could be easily accessed on your local browser at:-[http://ec2-54-1
 
 
 
-## Guided By
+## GUIDED BY:
 * PROF. HENERY WONG
 
 
-## Project Design
+## PROJECT DESIGN:
 
 ![](https://github.com/joseph-dougal/CS691/blob/main/wiki_images/system_imgs/ScreenShot7.png)
 ![](https://github.com/joseph-dougal/CS691/blob/main/wiki_images/system_imgs/ScreenShot1.png)
@@ -43,7 +43,7 @@ Smart Grader could be easily accessed on your local browser at:-[http://ec2-54-1
 
 The frontend of Smart Grader is implemented using HTML, CSS, and Javascript.There are basically three different user types-Teacher/Educator,Student,Others.Each of the user types would be able to create account in Smart Grader.Any existing users would also be able to reset their password using 'Forgot Password' option present in the login page.After logging into the website, each type of user would be able to perform task specific to the user.A teacher would be able to create questionaries for the student assignment and post the answers in Smart Grader which will allow the Smart Grader to grade the students based on the answers provided by the teacher.The teacher could also upload textbooks and notes in form of pdf or text files for the students to refer for the assignment.A teacher would get notified once a student has posted the answers for any assignment with the grades graded by Smart Grader.A student will get notification when any assignment is posted in Smart Grader after which they would be able to either write the answers to the questions or use the 'take me to the text' button available with Smart Grader which would direct the student to the part of textbook/notes where they could most probably find the answers to the assignment questions.Any parent or head of department(of an organization) could log in to Smart Grader and search the student/children names to find the list of assignments attempted by the student/child and their academic progress.
 
-## Technologies Used
+## TECHNOLOGIES USED:
 
 <img src="https://www.tensorflow.org/images/tf_logo_social.png" width="370" height="370">
 <img src="https://www.computing.co.uk/api/v1/wps/2136edb/8efaf5e2-4687-46e9-a8df-3e1a7493e150/3/AWS-580x358.jpg" width="370" height="370">
@@ -52,18 +52,22 @@ The frontend of Smart Grader is implemented using HTML, CSS, and Javascript.Ther
 <img src="https://www.brcline.com/wp-content/uploads/2016/01/bootstrap-logo.png" width="370" height="370">
 
 
-## CS691, Fall 2021 Deliverables
+## CS691, FALL 2021 DELIVERABLES:
 
-### Presentations (Sprint Reviews)
+### PRESENTATIONS (Sprint Reviews)
 
-* [Project Deliverable 1 - Team Presentation](https://classes.pace.edu/d2l/le/content/325891/viewContent/1534498/View)
-* [Project Deliverable 1 - Powerpoint Slides](https://paceuniversity-my.sharepoint.com/:p:/r/personal/eh26833n_pace_edu/_layouts/15/Doc.aspx?sourcedoc=%7BDC6CD99E-35E2-40B9-8859-762193280BC5%7D&file=Deliverable%20One-3.pptx&action=edit&mobileredirect=true)
-* [Project Deliverable 2 - Powerpoint Slides](https://paceuniversity-my.sharepoint.com/:p:/r/personal/eh26833n_pace_edu/_layouts/15/Doc.aspx?sourcedoc=%7B07F1506A-31A5-40FD-ADB1-12765D8D3064%7D&file=Deliverable%20Two1-2.pptx&wdOrigin=OFFICECOM-WEB.START.REC&ct=1635340431630&action=edit&mobileredirect=true)
-## Team Data repository
+### PROJECT DELIVERABLE 1-
+1.  [Project Deliverable 1 - Team Presentation](https://classes.pace.edu/d2l/le/content/325891/viewContent/1534498/View)
+2. [Project Deliverable 1 - Powerpoint Slides](https://paceuniversity-my.sharepoint.com/:p:/r/personal/eh26833n_pace_edu/_layouts/15/Doc.aspx?sourcedoc=%7BDC6CD99E-35E2-40B9-8859-762193280BC5%7D&file=Deliverable%20One-3.pptx&action=edit&mobileredirect=true)
+
+### PROJECT DELIVERABLE 2-
+1. [Project Deliverable 2 - Powerpoint Slides](https://paceuniversity-my.sharepoint.com/:p:/r/personal/eh26833n_pace_edu/_layouts/15/Doc.aspx?sourcedoc=%7B07F1506A-31A5-40FD-ADB1-12765D8D3064%7D&file=Deliverable%20Two1-2.pptx&wdOrigin=OFFICECOM-WEB.START.REC&ct=1635340431630&action=edit&mobileredirect=true)
+
+## TEAM DATA REPOSITORY:
 * [One Drive](https://paceuniversity-my.sharepoint.com/personal/eh26833n_pace_edu/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Feh26833n%5Fpace%5Fedu%2FDocuments%2FCS691)
 * [GitHub](https://github.com/joseph-dougal/CS691/)
 
 
-## Team Communication
+## TEAM COMMUNICATION:
 * Zoom
 * Discord
