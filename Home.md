@@ -69,6 +69,9 @@ The frontend of Smart Grader is implemented using HTML, CSS, and Javascript.Ther
 ### PROJECT DELIVERABLE 4-
 1. [Project Deliverable 4- Powerpoint Slides](https://github.com/joseph-dougal/CS691/blob/main/Powerpoint/Deliverable_Four.pptx)
 
+### MILESTONE TIMELINES:
+[Timeline for SmartGrader,Fall 2021 Deliverables](https://github.com/joseph-dougal/CS691/blob/main/Powerpoint/Milestone_Timeline.pdf)
+
 ## ADDITIONAL STORY ARTIFACTS:
 
 ### PRODUCT PERSONAS:
@@ -80,8 +83,7 @@ The frontend of Smart Grader is implemented using HTML, CSS, and Javascript.Ther
 
 4.[Persona 4- Working Parent](https://github.com/joseph-dougal/CS691/blob/main/Powerpoint/Personas/Persona%204(Parent).pdf)
 
-## MILESTONE TIMELINES:
-[Timeline for SmartGrader,Fall 2021 Deliverables](https://github.com/joseph-dougal/CS691/blob/main/Powerpoint/Milestone_Timeline.pdf)
+
 
 ## TEAM DATA REPOSITORY:
 * [One Drive](https://paceuniversity-my.sharepoint.com/personal/eh26833n_pace_edu/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Feh26833n%5Fpace%5Fedu%2FDocuments%2FCS691)
