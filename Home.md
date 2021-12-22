@@ -73,8 +73,11 @@ The frontend of Smart Grader is implemented using HTML, CSS, and Javascript.Ther
 
 ### PRODUCT PERSONAS:
 1.[Persona 1- Student](https://github.com/joseph-dougal/CS691/blob/main/Powerpoint/Personas/Persona%201(student).png)
+
 2.[Persona 2- Teacher](https://github.com/joseph-dougal/CS691/blob/main/Powerpoint/Personas/Persona%202(Teacher).png)
+
 3.[Persona 3- Head of Maths Department](https://github.com/joseph-dougal/CS691/blob/main/Powerpoint/Personas/Persona%203(HOD).png)
+
 4.[Persona 4- Working Parent](https://github.com/joseph-dougal/CS691/blob/main/Powerpoint/Personas/Persona%204(Parent).png)
 
 ## TEAM DATA REPOSITORY:
