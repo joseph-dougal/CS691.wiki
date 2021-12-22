@@ -57,11 +57,17 @@ The frontend of Smart Grader is implemented using HTML, CSS, and Javascript.Ther
 ### PRESENTATIONS (Sprint Reviews)
 
 ### PROJECT DELIVERABLE 1-
-1.  [Project Deliverable 1 - Team Presentation](https://classes.pace.edu/d2l/le/content/325891/viewContent/1534498/View)
-2. [Project Deliverable 1 - Powerpoint Slides](https://paceuniversity-my.sharepoint.com/:p:/r/personal/eh26833n_pace_edu/_layouts/15/Doc.aspx?sourcedoc=%7BDC6CD99E-35E2-40B9-8859-762193280BC5%7D&file=Deliverable%20One-3.pptx&action=edit&mobileredirect=true)
+1. [Project Deliverable 1 - Team Presentation](https://classes.pace.edu/d2l/le/content/325891/viewContent/1534498/View)
+2. [Project Deliverable 1- Powerpoint Slides](https://github.com/joseph-dougal/CS691/blob/main/Powerpoint/Deliverable_One.pptx)
 
 ### PROJECT DELIVERABLE 2-
-1. [Project Deliverable 2 - Powerpoint Slides](https://paceuniversity-my.sharepoint.com/:p:/r/personal/eh26833n_pace_edu/_layouts/15/Doc.aspx?sourcedoc=%7B07F1506A-31A5-40FD-ADB1-12765D8D3064%7D&file=Deliverable%20Two1-2.pptx&wdOrigin=OFFICECOM-WEB.START.REC&ct=1635340431630&action=edit&mobileredirect=true)
+1. [Project Deliverable 2- Powerpoint Slides](https://github.com/joseph-dougal/CS691/blob/main/Powerpoint/Deliverable_Two.pptx)
+
+### PROJECT DELIVERABLE 3-
+1. [Project Deliverable 3- Tech Paper ](https://github.com/joseph-dougal/CS691/blob/main/Powerpoint/CS691_tech_paper.pdf)
+
+### PROJECT DELIVERABLE 4-
+1. [Project Deliverable 4- Powerpoint Slides](https://github.com/joseph-dougal/CS691/blob/main/Powerpoint/Deliverable_Four.pptx)
 
 ## TEAM DATA REPOSITORY:
 * [One Drive](https://paceuniversity-my.sharepoint.com/personal/eh26833n_pace_edu/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Feh26833n%5Fpace%5Fedu%2FDocuments%2FCS691)
