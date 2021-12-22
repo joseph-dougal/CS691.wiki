@@ -72,13 +72,13 @@ The frontend of Smart Grader is implemented using HTML, CSS, and Javascript.Ther
 ## ADDITIONAL STORY ARTIFACTS:
 
 ### PRODUCT PERSONAS:
-1.[Persona 1- Student](https://github.com/joseph-dougal/CS691/blob/main/Powerpoint/Personas/Persona%201(student).png)
+1.[Persona 1- Student](https://github.com/joseph-dougal/CS691/blob/main/Powerpoint/Personas/Persona%201(student).pdf)
 
-2.[Persona 2- Teacher](https://github.com/joseph-dougal/CS691/blob/main/Powerpoint/Personas/Persona%202(Teacher).png)
+2.[Persona 2- Teacher](https://github.com/joseph-dougal/CS691/blob/main/Powerpoint/Personas/Persona%202(Teacher).pdf)
 
-3.[Persona 3- Head of Maths Department](https://github.com/joseph-dougal/CS691/blob/main/Powerpoint/Personas/Persona%203(HOD).png)
+3.[Persona 3- Head of Maths Department](https://github.com/joseph-dougal/CS691/blob/main/Powerpoint/Personas/Persona%203(HOD).pdf)
 
-4.[Persona 4- Working Parent](https://github.com/joseph-dougal/CS691/blob/main/Powerpoint/Personas/Persona%204(Parent).png)
+4.[Persona 4- Working Parent](https://github.com/joseph-dougal/CS691/blob/main/Powerpoint/Personas/Persona%204(Parent).pdf)
 
 ## TEAM DATA REPOSITORY:
 * [One Drive](https://paceuniversity-my.sharepoint.com/personal/eh26833n_pace_edu/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Feh26833n%5Fpace%5Fedu%2FDocuments%2FCS691)
