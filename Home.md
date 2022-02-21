@@ -63,6 +63,9 @@ The frontend of Smart Grader is implemented using HTML, CSS, and Javascript.Ther
 ### Technical Paper
 [View the technical paper for SmartGrader](https://github.com/joseph-dougal/CS691/blob/main/Powerpoint/CS691_tech_paper.pdf)
 
+### User Manual
+[View the User Manual for SmartGrader](https://github.com/joseph-dougal/CS691/blob/main/Powerpoint/User_Manual_v1.0.docx)
+
 ## CS691, FALL 2021 DELIVERABLES:
 
 ### PRESENTATIONS (Sprint Reviews)
