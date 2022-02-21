@@ -90,7 +90,7 @@ The frontend of Smart Grader is implemented using HTML, CSS, and Javascript.Ther
 
 [Timeline for SmartGrader,Spring 2022 Deliverables](https://github.com/joseph-dougal/CS691/blob/main/Powerpoint/Milestone_Timeline_Sem2.pdf)
 
-## BURNDOWN CHARTS:
+### BURNDOWN CHARTS:
 [Burndown Chart for Fall 2021 Deliverables](https://github.com/joseph-dougal/CS691/blob/main/Powerpoint/Burndown_Chart1.pdf)
 
 [Burndown Chart for Spring 2022 Deliverables](https://github.com/joseph-dougal/CS691/blob/main/Powerpoint/Burndown_Chart2.pdf)
