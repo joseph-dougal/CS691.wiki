@@ -51,6 +51,7 @@ The frontend of Smart Grader is implemented using HTML, CSS, and Javascript.Ther
 <img src="https://seeklogo.com/images/P/python-logo-C50EED1930-seeklogo.com.png" width="370" height="370">
 <img src="https://www.brcline.com/wp-content/uploads/2016/01/bootstrap-logo.png" width="370" height="370">
 
+
 ##APPLICATION MANUALS:
 
 ### Application Demo
