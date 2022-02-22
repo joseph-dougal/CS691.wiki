@@ -32,7 +32,7 @@ Smart Grader could be easily accessed on your local browser at:-[http://ec2-54-1
 ## PROJECT DESIGN:
 
 ![](https://github.com/joseph-dougal/CS691/blob/main/wiki_images/system_imgs/ScreenShot7.png)
-<img src="https://github.com/joseph-dougal/CS691/blob/docs/wiki_images/system_imgs/Register_-_Smart_Grader.png" width="370" height="370">
+<img src="https://github.com/joseph-dougal/CS691/blob/docs/wiki_images/system_imgs/Register_-_Smart_Grader.png" width="500" height="250">
 
 ![](https://github.com/joseph-dougal/CS691/blob/docs/wiki_images/system_imgs/Login_-_Smart_Grader.png)
 ![](https://github.com/joseph-dougal/CS691/blob/docs/wiki_images/system_imgs/Forgot_Password_-_Smart_Grader.png)
