@@ -22,7 +22,7 @@ Smart Grader could be easily accessed on your local browser at:-[http://ec2-54-1
 ![](https://github.com/joseph-dougal/CS691/blob/main/wiki_images/Team/Rithvik.jpg)
 ![](https://github.com/joseph-dougal/CS691/blob/main/wiki_images/Team/TJ_cropped.jpg)
 
-
+![](https://github.com/joseph-dougal/CS691/blob/docs/wiki_images/Team/Screen%20Shot%202022-02-22%20at%203.08.46%20PM.png)
 
 
 ## GUIDED BY:
