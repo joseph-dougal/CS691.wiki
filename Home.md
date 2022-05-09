@@ -102,7 +102,7 @@ The frontend of Smart Grader is implemented using HTML, CSS, and Javascript.Ther
 2. [Project Deliverable 6 - Powerpoint Slides](https://github.com/joseph-dougal/CS691/blob/docs/Powerpoint/Deliverable_Six-2.pptx)
 
 ### PROJECT DELIVERABLE 7:-
-1. [Project Deliverable 7 - Team Presentation]
+1. [Project Deliverable 7 - Team Presentation](https://vimeo.com/703468053)
 2. [Project Deliverable 7 - Powerpoint Slides]
 
 ## MILESTONE TIMELINES:
