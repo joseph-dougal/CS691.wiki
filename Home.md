@@ -30,20 +30,20 @@ Smart Grader could be easily accessed on your local browser at:-[http://ec2-54-1
 
 ## PROJECT DESIGN:
 
-<img src="https://github.com/joseph-dougal/CS691/blob/docs/wiki_images/system_imgs/Educator_login.png" width="440" height="220">
-<img src="https://github.com/joseph-dougal/CS691/blob/docs/wiki_images/system_imgs/Student_login.png" width="440" height="220">
+<img src="https://github.com/joseph-dougal/CS691/blob/docs/wiki_images/Screen%20Shot%202022-05-03%20at%206.53.04%20PM.png" width="440" height="220">
+<img src="https://github.com/joseph-dougal/CS691/blob/docs/wiki_images/Screen%20Shot%202022-05-03%20at%206.53.25%20PM.png" width="440" height="220">
 
-<img src="https://github.com/joseph-dougal/CS691/blob/docs/wiki_images/system_imgs/Register_-_Smart_Grader.png" width="440" height="220">
-<img src="https://github.com/joseph-dougal/CS691/blob/docs/wiki_images/system_imgs/Login_-_Smart_Grader.png" width="440" height="220">
+<img src="https://github.com/joseph-dougal/CS691/blob/docs/wiki_images/Screen%20Shot%202022-05-03%20at%206.53.51%20PM.png" width="440" height="220">
+<img src="https://github.com/joseph-dougal/CS691/blob/docs/wiki_images/Screen%20Shot%202022-05-03%20at%206.54.04%20PM.png" width="440" height="220">
 
-<img src="https://github.com/joseph-dougal/CS691/blob/docs/wiki_images/system_imgs/Forgot_Password_-_Smart_Grader.png" width="440" height="220">
-<img src="https://github.com/joseph-dougal/CS691/blob/docs/wiki_images/system_imgs/Display_subjects.png" width="440" height="220">
+<img src="https://github.com/joseph-dougal/CS691/blob/docs/wiki_images/Screen%20Shot%202022-05-03%20at%206.54.22%20PM.png" width="440" height="220">
+<img src="https://github.com/joseph-dougal/CS691/blob/docs/wiki_images/Screen%20Shot%202022-05-03%20at%206.54.58%20PM.png" width="440" height="220">
 
-<img src="https://github.com/joseph-dougal/CS691/blob/docs/wiki_images/system_imgs/Insert_quest.png" width="440" height="220">
-<img src="https://github.com/joseph-dougal/CS691/blob/docs/wiki_images/system_imgs/Delete_quest.png" width="440" height="220">
+<img src="https://github.com/joseph-dougal/CS691/blob/docs/wiki_images/Screen%20Shot%202022-05-03%20at%206.55.13%20PM.png" width="440" height="220">
+<img src="https://github.com/joseph-dougal/CS691/blob/docs/wiki_images/Screen%20Shot%202022-05-03%20at%206.55.27%20PM.png" width="440" height="220">
 
-<img src="https://github.com/joseph-dougal/CS691/blob/docs/wiki_images/system_imgs/Student_page.png" width="440" height="220">
-<img src="https://github.com/joseph-dougal/CS691/blob/docs/wiki_images/system_imgs/ScreenShot4.png" width="440" height="220">
+<img src="https://github.com/joseph-dougal/CS691/blob/docs/wiki_images/Screen%20Shot%202022-05-03%20at%206.55.40%20PM.png" width="440" height="220">
+
 
 
 The frontend of Smart Grader is implemented using HTML, CSS, and Javascript.There are basically three different user types-Teacher/Educator,Student,Others.Each of the user types would be able to create account in Smart Grader.Any existing users would also be able to reset their password using 'Forgot Password' option present in the login page.After logging into the website, each type of user would be able to perform task specific to the user.A teacher would be able to create questionaries for the student assignment and post the answers in Smart Grader which will allow the Smart Grader to grade the students based on the answers provided by the teacher.The teacher could also upload textbooks and notes in form of pdf or text files for the students to refer for the assignment.A teacher would get notified once a student has posted the answers for any assignment with the grades graded by Smart Grader.A student will get notification when any assignment is posted in Smart Grader after which they would be able to either write the answers to the questions or use the 'take me to the text' button available with Smart Grader which would direct the student to the part of textbook/notes where they could most probably find the answers to the assignment questions.Any parent or head of department(of an organization) could log in to Smart Grader and search the student/children names to find the list of assignments attempted by the student/child and their academic progress.
