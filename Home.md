@@ -56,8 +56,8 @@ The frontend of Smart Grader is implemented using HTML, CSS, and Javascript.Ther
 <img src="https://seeklogo.com/images/P/python-logo-C50EED1930-seeklogo.com.png" width="370" height="370">
 <img src="https://www.brcline.com/wp-content/uploads/2016/01/bootstrap-logo.png" width="370" height="370">
 
-<img src="https://github.com/joseph-dougal/CS691/blob/main/wiki_images/system_imgs/2E4FFE75-E8EF-4DFE-8BE1-F7C8A0ECADCE.png" width="370" height="370">
-<img src="https://github.com/joseph-dougal/CS691/blob/main/wiki_images/system_imgs/72948ABC-9AB0-4902-913B-5A994DFD5B01.jpeg" width="370" height="370">
+<img src="https://github.com/joseph-dougal/CS691/blob/docs/wiki_images/an-introduction-to-natural-language-processing-with-python-for-seos-5f3519eeb8368.png" width="370" height="370">
+<img src="https://github.com/joseph-dougal/CS691/blob/docs/wiki_images/GoogleBert_1920.jpg" width="370" height="370">
 
 ## APPLICATION MANUALS:
 
