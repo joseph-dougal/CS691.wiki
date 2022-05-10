@@ -10,7 +10,7 @@ Smart Grader could be easily accessed on your local browser at:-[http://ec2-54-1
 
 ## TEAM MEMBERS:
 
-![Scrum Master/Project Manager](https://github.com/joseph-dougal/CS691/blob/main/wiki_images/Team/AKANKSHYA_cropped.jpg)
+![](https://github.com/joseph-dougal/CS691/blob/main/wiki_images/Team/AKANKSHYA_cropped.jpg)
 [![](https://github.com/joseph-dougal/CS691/blob/main/wiki_images/Team/Emi_cropped.jpg)](https://www.linkedin.com/in/EmiHarry)
 
 ![](https://github.com/joseph-dougal/CS691/blob/main/wiki_images/Team/Gio_cropped.jpg)
