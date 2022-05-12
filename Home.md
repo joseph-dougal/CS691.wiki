@@ -35,12 +35,10 @@ Smart Grader could be easily accessed on your local browser at:-[http://ec2-54-1
 <img src="https://github.com/joseph-dougal/CS691/blob/docs/wiki_images/Screen%20Shot%202022-05-03%20at%206.53.51%20PM.png" width="440" height="220">
 <img src="https://github.com/joseph-dougal/CS691/blob/docs/wiki_images/Screen%20Shot%202022-05-03%20at%206.54.04%20PM.png" width="440" height="220">
 
-<img src="https://github.com/joseph-dougal/CS691/blob/docs/wiki_images/Screen%20Shot%202022-05-03%20at%206.54.22%20PM.png" width="440" height="220">
 <img src="https://github.com/joseph-dougal/CS691/blob/docs/wiki_images/Screen%20Shot%202022-05-03%20at%206.54.58%20PM.png" width="440" height="220">
-
 <img src="https://github.com/joseph-dougal/CS691/blob/docs/wiki_images/Screen%20Shot%202022-05-03%20at%206.55.13%20PM.png" width="440" height="220">
-<img src="https://github.com/joseph-dougal/CS691/blob/docs/wiki_images/Screen%20Shot%202022-05-03%20at%206.55.27%20PM.png" width="440" height="220">
 
+<img src="https://github.com/joseph-dougal/CS691/blob/docs/wiki_images/Screen%20Shot%202022-05-03%20at%206.55.27%20PM.png" width="440" height="220">
 <img src="https://github.com/joseph-dougal/CS691/blob/docs/wiki_images/Screen%20Shot%202022-05-03%20at%206.55.40%20PM.png" width="440" height="220">
 
 
