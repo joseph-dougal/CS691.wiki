@@ -116,14 +116,17 @@ The frontend of Smart Grader is implemented using HTML, CSS, and Javascript.Ther
 ## ADDITIONAL STORY ARTIFACTS:
 
 ### PRODUCT PERSONAS:
-1.[Persona 1- Student](https://github.com/joseph-dougal/CS691/blob/main/Powerpoint/Personas/Persona%201(student).pdf)
+1.[Persona 1- Student](https://github.com/joseph-dougal/CS691/blob/docs/wiki_images/student_persona.pdf)
 
-2.[Persona 2- Teacher](https://github.com/joseph-dougal/CS691/blob/main/Powerpoint/Personas/Persona%202(Teacher).pdf)
+2.[Persona 2- Teacher](https://github.com/joseph-dougal/CS691/blob/docs/wiki_images/Teacher_persona.pdf)
 
-3.[Persona 3- Head of Maths Department](https://github.com/joseph-dougal/CS691/blob/main/Powerpoint/Personas/Persona%203(HOD).pdf)
+### FUTURE SCOPE
 
-4.[Persona 4- Working Parent](https://github.com/joseph-dougal/CS691/blob/main/Powerpoint/Personas/Persona%204(Parent).pdf)
+1.[User Persona 3- Head of Maths Department](https://github.com/joseph-dougal/CS691/blob/main/Powerpoint/Personas/Persona%203(HOD).pdf)
 
+2.[User Persona 4- Working Parent](https://github.com/joseph-dougal/CS691/blob/main/Powerpoint/Personas/Persona%204(Parent).pdf)
+
+3.[Paywall Feature for Smart Grader](https://github.com/joseph-dougal/CS691/blob/docs/wiki_images/Screen%20Shot%202022-05-03%20at%206.54.22%20PM.png")
 
 
 ## TEAM DATA REPOSITORY:
