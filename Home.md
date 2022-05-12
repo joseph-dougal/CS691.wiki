@@ -126,7 +126,7 @@ The frontend of Smart Grader is implemented using HTML, CSS, and Javascript.Ther
 
 2.[User Persona 4- Working Parent](https://github.com/joseph-dougal/CS691/blob/main/Powerpoint/Personas/Persona%204(Parent).pdf)
 
-3.[Paywall Feature for Smart Grader](https://github.com/joseph-dougal/CS691/blob/docs/wiki_images/Screen%20Shot%202022-05-03%20at%206.54.22%20PM.png")
+3.[Paywall Feature for Smart Grader](https://github.com/joseph-dougal/CS691/blob/docs/wiki_images/Screen%20Shot%202022-05-03%20at%206.54.22%20PM.png)
 
 
 ## TEAM DATA REPOSITORY:
