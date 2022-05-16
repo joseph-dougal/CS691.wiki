@@ -134,7 +134,7 @@ The frontend of Smart Grader is implemented using HTML, CSS, and Javascript.Ther
 
 
 ## TEAM DATA REPOSITORY:
-* [One Drive](https://paceuniversity-my.sharepoint.com/personal/eh26833n_pace_edu/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Feh26833n%5Fpace%5Fedu%2FDocuments%2FCS691)
+* [One Drive](https://paceuniversity-my.sharepoint.com/:f:/g/personal/eh26833n_pace_edu/EiCSZJ2rW29Nttudw3R6BicBMxVg_bZPlntHXwX3lLqy4A)
 * [GitHub](https://github.com/joseph-dougal/CS691/)
 
 
